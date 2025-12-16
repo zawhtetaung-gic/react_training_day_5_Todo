@@ -22,14 +22,11 @@ const Todo = () => {
         />
         <button type="submit">Add</button>
       </form>
+
       {/* {console.log(todos)} */}
-      <ul>
-        {todos.map((t, index) => (
-          <TodoItem key={index} item={t} />
-        ))}
-      </ul>
-      <h1 className="header">hello</h1>
-      <h2 className="another">another hello</h2>
+      {todos.map((t, index) => (
+        <TodoItem key={index} item={t} />
+      ))}
     </div>
   );
 };

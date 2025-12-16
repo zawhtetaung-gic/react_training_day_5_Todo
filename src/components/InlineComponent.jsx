@@ -1,14 +1,13 @@
-import React from "react";
-// import "../css/Style.css";
 const InlineComponent = () => {
-  //   const headStyle = {
-  //     color: "grey",
-  //     fontSize: "100px",
-  //   };
+  const styles = {
+    color: "red",
+    fontSize: "100px",
+  };
   return (
-    <div>
-      <h1 className="header">This is inline component</h1>
-    </div>
+    <>
+      <div style={styles}>InlineComponent</div>
+      <div style={styles}>another Component</div>
+    </>
   );
 };
 
