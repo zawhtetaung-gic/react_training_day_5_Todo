@@ -5,7 +5,7 @@ import "./css/anotherStyle.css";
 function App() {
   return (
     <>
-      <Todo />
+      {/* <Todo /> */}
       <InlineComponent />
     </>
   );

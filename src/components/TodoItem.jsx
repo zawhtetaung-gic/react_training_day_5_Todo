@@ -1,9 +1,7 @@
-import React from "react";
-
 const TodoItem = ({ item }) => {
   return (
     <>
-      <li>{item}</li>
+      <h2>{item}</h2>
     </>
   );
 };
